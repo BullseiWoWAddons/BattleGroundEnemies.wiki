@@ -14,7 +14,7 @@ Its recommended to use this automatic target marking option when you are the mai
 lets say you want to write a macro to cast cyclone on the enemy player,
       you can achieve this with the following macro:
 ```
-//targetexact %n
+/targetexact %n
 /cast cyclone
 /targetlasttarget
 ```
