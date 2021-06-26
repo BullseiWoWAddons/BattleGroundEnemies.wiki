@@ -5,8 +5,8 @@ Because the time until revival is not consistant in normal battlegrounds, theref
 ## How does the target calling work?
 it works via the raid target icons, you can set the addon to notifiy you when a new enemy is targeted with the skull icon, you can also enable an option in the rbg settings which automatically marks your current target with the skull icon.
 When the automatic target marking option is set the addon will mark your current target in the following cases:
-* You are the groupleader and there is no assistent in the group
-* You are a assistent
+* You are the groupleader and there is no assistant in the group
+* You are a assistant
 
 Its recommended to use this automatic target marking option when you are the main target caller in the raid, in case you die another person can take over and set raid marks manually, this way the other raidmembers will get notified when there is a new target.
 
