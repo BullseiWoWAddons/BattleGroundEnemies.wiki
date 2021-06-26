@@ -9,6 +9,7 @@ it works via the raid target icons, you can set the addon to notifiy you when a 
 When the automatic target marking option is set the addon will mark your current target in the following cases:
 * You are the groupleader and there is no assistent in the group
 * You are a assistent
+
 Its recommended to use this automatic target marking option when you are the main target caller in the raid, in case you die another person can take over and set raid marks manually, this way the other raidmembers will get notified when there is a new target.
 
 ## How does the custom macro work?
