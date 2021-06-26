@@ -26,10 +26,10 @@
       get </p>
     <h2> How does the custom macro work? </h2>
     <p> lets say you want to write a macro to cast cyclone on the enemy player,
-      you can achieve this with the following macro: <br>
-      <code> /targetexact %n <br>
-        /cast cyclone <br>
-        /targetlasttarget </code> </p>
+      you can achieve this with the following macro:
+      /targetexact %n 
+      /cast cyclone 
+      /targetlasttarget 
     <p> This will target the player using /targetexact (%n will get
       substituted by the playername by BGE) cast cyclone on him and target your
       previous target. </p>
