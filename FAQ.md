@@ -1,5 +1,3 @@
-# FAQ
-
 
 ## Why does the respawn timer not whow up in normal battlegrounds?
 Because the time until revival is not consistant in normal battlegrounds, therefore it only shows up in rated where the res timer is always around 26 seconds.
