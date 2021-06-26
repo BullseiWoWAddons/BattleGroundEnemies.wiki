@@ -11,7 +11,7 @@ When the automatic target marking option is set the addon will mark your current
 Its recommended to use this automatic target marking option when you are the main target caller in the raid, in case you die another person can take over and set raid marks manually, this way the other raidmembers will get notified when there is a new target.
 
 ## How does the custom macro work?
-lets say you want to write a macro to cast cyclone on the enemy player,
+Lets say you want to write a macro to cast cyclone on the enemy player,
       you can achieve this with the following macro:
 ```
 /targetexact %n
