@@ -18,7 +18,7 @@ Lets say you want to write a macro to cast cyclone on the enemy player,
 /cast cyclone
 /targetlasttarget
 ```
-This will target the player using /targetexact (%n will get substituted by the playername by BGE) cast cyclone on him and target your previous target.
+This will target the player using /targetexact (%n will get substituted with the playername by BGE) cast cyclone on him and target your previous target.
 
 ## How does the version check work?
 Simply type /bgev into the chat.
